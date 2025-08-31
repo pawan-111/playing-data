@@ -1,2 +1,6 @@
 hello i am new data
+<<<<<<< HEAD
 i am on the mian branch .make sure for changes
+=======
+ i am modifying the data
+>>>>>>> feature_new
