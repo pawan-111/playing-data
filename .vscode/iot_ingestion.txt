@@ -1,7 +1,7 @@
 t is the real time data
 
 <<<<<<< HEAD
-new chnages, on this different thing 
+new chnages, on this different thing
 =======
 new chnagesuu
 >>>>>>> feature_b
